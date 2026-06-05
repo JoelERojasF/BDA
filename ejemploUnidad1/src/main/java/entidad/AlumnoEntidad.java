@@ -8,7 +8,7 @@ package entidad;
  *
  * @author le0jx
  */
-public class Alumno {
+public class AlumnoEntidad {
     private String id;
     private String nombre;
     private String apellidoPaterno;
@@ -16,10 +16,10 @@ public class Alumno {
     private boolean esActivo;
     private boolean esEliminado;
 
-    public Alumno() {
+    public AlumnoEntidad() {
     }
 
-    public Alumno(String id, String nombre, String apellidoPaterno, String apellidoMaterno, boolean esActivo, boolean esEliminado) {
+    public AlumnoEntidad(String id, String nombre, String apellidoPaterno, String apellidoMaterno, boolean esActivo, boolean esEliminado) {
         this.id = id;
         this.nombre = nombre;
         this.apellidoPaterno = apellidoPaterno;

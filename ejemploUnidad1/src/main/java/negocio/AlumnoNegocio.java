@@ -6,7 +6,7 @@ package negocio;
 
 import dto.EditarAlumnoDTO;
 import dto.GuardarAlumnoDTO;
-import entidad.Alumno;
+import entidad.AlumnoEntidad;
 import java.util.List;
 import persistencia.IAlumnoDAO;
 import persistencia.PersistenciaException;
@@ -25,10 +25,10 @@ public class AlumnoNegocio implements IAlumnoNegocio{
     
 
     @Override
-    public Alumno guardarAlumno(GuardarAlumnoDTO registro) throws NegocioException {
+    public AlumnoEntidad guardarAlumno(GuardarAlumnoDTO registro) throws NegocioException {
         try{
             this.reglasNegocioAlumno();
-            Alumno alumnoGuardado = this.alumnoDAO.guardarAlumno(registro);
+            AlumnoEntidad alumnoGuardado = this.alumnoDAO.guardarAlumno(registro);
             return alumnoGuardado;
         } catch(PersistenciaException ex){
         System.getLogger(AlumnoNegocio.class.getName()).log(System.Logger.Level.ALL, ex);
@@ -41,22 +41,22 @@ public class AlumnoNegocio implements IAlumnoNegocio{
     }
 
     @Override
-    public Alumno editarAlumno(EditarAlumnoDTO registro) throws NegocioException {
+    public AlumnoEntidad editarAlumno(EditarAlumnoDTO registro) throws NegocioException {
         throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
     }
 
     @Override
-    public Alumno eliminarAlumno(String id) throws NegocioException {
+    public AlumnoEntidad eliminarAlumno(String id) throws NegocioException {
         throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
     }
 
     @Override
-    public Alumno BuscarPorID(String id) throws NegocioException {
+    public AlumnoEntidad BuscarPorID(String id) throws NegocioException {
         throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
     }
 
     @Override
-    public List<Alumno> listarAlumnos(String filtro) throws NegocioException {
+    public List<AlumnoEntidad> listarAlumnos(String filtro) throws NegocioException {
         throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
     }
     

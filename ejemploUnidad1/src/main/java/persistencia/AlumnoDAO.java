@@ -6,7 +6,7 @@ package persistencia;
 
 import dto.EditarAlumnoDTO;
 import dto.GuardarAlumnoDTO;
-import entidad.Alumno;
+import entidad.AlumnoEntidad;
 import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.SQLException;
@@ -25,7 +25,7 @@ public class AlumnoDAO implements IAlumnoDAO {
     }
 
     @Override
-    public Alumno guardarAlumno(GuardarAlumnoDTO registro) throws PersistenciaException {
+    public AlumnoEntidad guardarAlumno(GuardarAlumnoDTO registro) throws PersistenciaException {
        
         
         try (Connection conexion = this.conexion.crearConexion()) {
@@ -51,22 +51,22 @@ public class AlumnoDAO implements IAlumnoDAO {
     }
 
     @Override
-    public Alumno editarAlumno(EditarAlumnoDTO registro) throws PersistenciaException {
+    public AlumnoEntidad editarAlumno(EditarAlumnoDTO registro) throws PersistenciaException {
         throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
     }
 
     @Override
-    public Alumno BuscarPorID(String id) throws PersistenciaException {
+    public AlumnoEntidad BuscarPorID(String id) throws PersistenciaException {
         throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
     }
 
     @Override
-    public Alumno eliminarAlumno(String id) throws PersistenciaException {
+    public AlumnoEntidad eliminarAlumno(String id) throws PersistenciaException {
         throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
     }
 
     @Override
-    public List<Alumno> listarAlumnos(String parametro) throws PersistenciaException {
+    public List<AlumnoEntidad> listarAlumnos(String parametro) throws PersistenciaException {
         throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
     }
     

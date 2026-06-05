@@ -6,7 +6,7 @@ package negocio;
 
 import dto.EditarAlumnoDTO;
 import dto.GuardarAlumnoDTO;
-import entidad.Alumno;
+import entidad.AlumnoEntidad;
 import java.util.List;
 import persistencia.PersistenciaException;
 
@@ -15,9 +15,9 @@ import persistencia.PersistenciaException;
  * @author le0jx
  */
 public interface IAlumnoNegocio {
-    Alumno guardarAlumno(GuardarAlumnoDTO registro) throws NegocioException;
-    Alumno editarAlumno(EditarAlumnoDTO registro) throws NegocioException;
-    Alumno eliminarAlumno(String id) throws NegocioException;
-    Alumno BuscarPorID(String id) throws NegocioException;
-    List<Alumno> listarAlumnos(String filtro) throws NegocioException;
+    AlumnoEntidad guardarAlumno(GuardarAlumnoDTO registro) throws NegocioException;
+    AlumnoEntidad editarAlumno(EditarAlumnoDTO registro) throws NegocioException;
+    AlumnoEntidad eliminarAlumno(String id) throws NegocioException;
+    AlumnoEntidad BuscarPorID(String id) throws NegocioException;
+    List<AlumnoEntidad> listarAlumnos(String filtro) throws NegocioException;
 }
