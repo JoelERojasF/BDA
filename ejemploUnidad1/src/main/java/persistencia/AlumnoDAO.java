@@ -4,12 +4,13 @@
  */
 package persistencia;
 
+import dto.EditarAlumnoDTO;
 import dto.GuardarAlumnoDTO;
 import entidad.Alumno;
 import java.sql.Connection;
-import java.sql.DriverManager;
 import java.sql.PreparedStatement;
 import java.sql.SQLException;
+import java.util.List;
 
 /**
  *
@@ -47,6 +48,26 @@ public class AlumnoDAO implements IAlumnoDAO {
             System.out.println("Motivo del error: " + e.getMessage());
             throw new PersistenciaException(e.getMessage());
         }
+    }
+
+    @Override
+    public Alumno editarAlumno(EditarAlumnoDTO registro) throws PersistenciaException {
+        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
+    }
+
+    @Override
+    public Alumno BuscarPorID(String id) throws PersistenciaException {
+        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
+    }
+
+    @Override
+    public Alumno eliminarAlumno(String id) throws PersistenciaException {
+        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
+    }
+
+    @Override
+    public List<Alumno> listarAlumnos(String parametro) throws PersistenciaException {
+        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
     }
     
 }

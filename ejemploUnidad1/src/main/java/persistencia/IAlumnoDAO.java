@@ -4,8 +4,10 @@
  */
 package persistencia;
 
+import dto.EditarAlumnoDTO;
 import dto.GuardarAlumnoDTO;
 import entidad.Alumno;
+import java.util.List;
 
 /**
  *
@@ -13,4 +15,8 @@ import entidad.Alumno;
  */
 public interface IAlumnoDAO {
     Alumno guardarAlumno(GuardarAlumnoDTO registro) throws PersistenciaException;
+    Alumno editarAlumno(EditarAlumnoDTO registro) throws PersistenciaException;
+    Alumno eliminarAlumno(String id) throws PersistenciaException;
+    Alumno BuscarPorID(String id) throws PersistenciaException;
+    List<Alumno> listarAlumnos(String filtro) throws PersistenciaException;
 }
